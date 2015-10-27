@@ -6,7 +6,7 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☑ human inter-region connectivity
 
-☐ Move [readme](https://github.com/tvachnad/Neural-Network/blob/master/README.md) to wiki, delete original
+☐ Move [readme](https://github.com/tvachnad/Neural-Network/blob/master/README.md) to wiki, include only link to wiki alone in original. 
 
 ☐ Move [todo](https://github.com/tvachnad/Neural-Network/blob/master/TODO.md) to wiki, delete original
 
