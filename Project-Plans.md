@@ -2,7 +2,7 @@ Here we will describe the plans for this project along with current status and n
 
 Task list
 -----
-Key:   ☑ Task we did | ☐ To-do | ☒ Task we didn't do 
+Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☑ human inter-region connectivity
 
