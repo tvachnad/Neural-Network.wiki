@@ -4,6 +4,8 @@ Task list
 -----
 Key:   ☑ Task we did | ☐ To-do | ☒ Task we didn't do 
 
+***
+
 ☑ human inter-region connectivity
 
 ☐ axons of in/ex neurons also colored red/blue as their cell bodies are
