@@ -6,6 +6,10 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☑ human inter-region connectivity
 
+☐ Move `[readme](https://github.com/tvachnad/Neural-Network/blob/master/README.md)` to wiki, delete original
+
+☐ Move `[todo](https://github.com/tvachnad/Neural-Network/blob/master/TODO.md)` to wiki, delete original
+
 ☐ axons of in/ex neurons also colored red/blue as their cell bodies are
 
 ☐ snap to position buttons for brain (e.g., top view, side view left, side view right, etc.)
