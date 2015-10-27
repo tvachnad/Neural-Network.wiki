@@ -10,6 +10,10 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☐ Move [todo](https://github.com/tvachnad/Neural-Network/blob/master/TODO.md) to wiki, delete original
 
+☐ Move [Instruction document](https://docs.google.com/document/d/1KPssdV8hm9OyyBiSqndyIYOdPvFuAqYa62UUiR05qcQ/edit?usp=sharing) to wiki
+
+☐ Move [Scale document](https://docs.google.com/document/d/1KrAcBsrdQghJ2enxkeDJY6uyN9U7WB6Sg_iWKUgKYEg/edit?usp=sharing) to wiki
+
 ☐ axons of in/ex neurons also colored red/blue as their cell bodies are
 
 ☐ snap to position buttons for brain (e.g., top view, side view left, side view right, etc.)
