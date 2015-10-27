@@ -7,3 +7,8 @@ Task list
 ☐ snap to position buttons for brain
 
 ☒ Task we didn't do
+
+☐ axons of in/ex neurons also colored red/blue as their cell bodies are
+
+☐ snap to position buttons for brain (e.g., top view, side view left, side view right, etc.)
+
