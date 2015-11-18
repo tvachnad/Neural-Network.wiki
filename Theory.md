@@ -158,8 +158,3 @@ if m >= 3 && enough time has passed // refractory period
   - 0-p of positive and 0-n of negative and possibly modify these values
 - neuron has boolean: inhibitor true/false
   -eventually: colorful difference between inhibitory and excitatory signals
-
-**STDP**
-
-- implement Spike-timing dependent plasticity, and a learning task. -reinforcement-stdp?
-- update connection weights, based on firing patterns.
