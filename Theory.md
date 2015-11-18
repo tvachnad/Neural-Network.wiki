@@ -1,4 +1,4 @@
-eural-Glial Network
+Neural-Glial Network
 ==============
 
 [Demo](https://tvachnad.github.io/Neural-Network/)
