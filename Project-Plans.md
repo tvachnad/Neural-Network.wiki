@@ -23,3 +23,8 @@ Maybe someday
 ☐ Make display only a plugin for BRIAN: 
 * This link describes the tools we will likely use to talk between external stuff like inputs, sensors, outputs to javascript, and BRIAN: https://brian2.readthedocs.org/en/latest/advanced/interface.html?highlight=interface
 * Interfaces: the CherryPy package can be used to write HTML interfaces to Brian simulations (running locally or on a web server). There are also a number of third-party packages available for graphic interfaces: http://www.cherrypy.org/
+
+**STDP**
+
+- implement Spike-timing dependent plasticity, and a learning task. -reinforcement-stdp?
+- update connection weights, based on firing patterns.
