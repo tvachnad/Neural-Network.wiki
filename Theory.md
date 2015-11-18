@@ -1,8 +1,6 @@
 Whole Brain Neural Network Model
 ==============
 
-[Demo](https://tvachnad.github.io/Neural-Network/)
-
 An interactive 3D visualization of a neural network
 
 Neurons:
