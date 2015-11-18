@@ -6,13 +6,15 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☑ human inter-region connectivity
 
-☐ Move [readme](https://github.com/tvachnad/Neural-Network/blob/master/README.md) to wiki, include only link to wiki alone in original. 
+☑ Move [readme](https://github.com/tvachnad/Neural-Network/blob/master/README.md) to wiki, include only link to wiki alone in original. 
 
-☐ Move [todo](https://github.com/tvachnad/Neural-Network/blob/master/TODO.md) to wiki, delete original
+☑ Move [todo](https://github.com/tvachnad/Neural-Network/blob/master/TODO.md) to wiki, delete original
 
 ☐ Move [Instruction document](https://docs.google.com/document/d/1KPssdV8hm9OyyBiSqndyIYOdPvFuAqYa62UUiR05qcQ/edit?usp=sharing) to wiki
 
 ☐ Move [Scale document](https://docs.google.com/document/d/1KrAcBsrdQghJ2enxkeDJY6uyN9U7WB6Sg_iWKUgKYEg/edit?usp=sharing) to wiki -- maybe? 
+
+☐ clean up, update, and improve content on wiki
 
 ☐ axons of in/ex neurons also colored red/blue as their cell bodies are
 
