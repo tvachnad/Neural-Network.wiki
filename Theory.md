@@ -1,9 +1,7 @@
-Neural-Glial Network
+Whole Brain Neural Network Model
 ==============
 
 [Demo](https://tvachnad.github.io/Neural-Network/)
-
-[Paper](http://edlab-www.cs.umass.edu/~tvachnad/FinalProjectWrite-Up.pdf)
 
 An interactive 3D visualization of a neural network
 
