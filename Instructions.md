@@ -5,3 +5,4 @@ A collapsable control panel is set to be visible by default on the right hand si
 
 Note that activity dynamics of the network depend on levels of many parameters, so one might not see realistic activity moving throughout the network without tweaking these manually (in the menus at right).
 
+To proceed, see: [Network details](https://github.com/tvachnad/Neural-Network/wiki/Network-details)
