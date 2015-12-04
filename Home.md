@@ -1,5 +1,7 @@
 Welcome to the wiki for the **BrainPower Project**!
 
+Energized neuroscience: We model cellular energy supply in human brain networks! 
+
 Start here: 
 
 1. [Instructions](https://github.com/tvachnad/Neural-Network/wiki/Instructions)
