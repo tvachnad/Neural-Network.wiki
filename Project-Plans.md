@@ -20,6 +20,10 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☐ snap to position buttons for brain (e.g., top view, side view left, side view right, etc.)
 
+☐ Improve refractory periods
+1) Include the ability to set the "refractory period" duration in the "Activation function settings" The current one is a "hard refractory period".
+2) Also add a more realistic neuronal refractory period which works in parallel with the hard limit (current). For example, which degrease the membrane potential quite low after firing, which has a similar impact to hard refractory periods. This would come into play after the hard refractory period.
+
 Maybe someday
 -----
 ☐ Make display only a plugin for BRIAN: 
