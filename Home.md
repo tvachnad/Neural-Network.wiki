@@ -1,6 +1,6 @@
 Welcome to the wiki for the **BrainPower Project**!
 
-[Instructions](https://github.com/tvachnad/Neural-Network/wiki/Instructions)
+Start here: [Instructions](https://github.com/tvachnad/Neural-Network/wiki/Instructions)
 
 [Network details](https://github.com/tvachnad/Neural-Network/wiki/Network-details)
 
