@@ -14,9 +14,7 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 
 ☐ Move [Scale document](https://docs.google.com/document/d/1KrAcBsrdQghJ2enxkeDJY6uyN9U7WB6Sg_iWKUgKYEg/edit?usp=sharing) to wiki -- maybe? 
 
-☐ clean up, update, and improve content on wiki
-
-☐ axons of in/ex neurons also colored red/blue as their cell bodies are
+☑ axons of in/ex neurons also colored red/blue as their cell bodies are
 
 ☐ snap to position buttons for brain (e.g., top view, side view left, side view right, etc.)
 
@@ -61,11 +59,12 @@ observed in the model the emergent pattern that: the anti-correlated inhibitory 
 
 Maybe someday
 -----
-☐ Make display only a plugin for BRIAN: 
+
+☐ STDP
+- implement Spike-timing dependent plasticity, and a learning task. -reinforcement-stdp?
+- update connection weights, based on firing patterns.
+
+☒ Make display only a plugin for BRIAN: 
 * This link describes the tools we will likely use to talk between external stuff like inputs, sensors, outputs to javascript, and BRIAN: https://brian2.readthedocs.org/en/latest/advanced/interface.html?highlight=interface
 * Interfaces: the CherryPy package can be used to write HTML interfaces to Brian simulations (running locally or on a web server). There are also a number of third-party packages available for graphic interfaces: http://www.cherrypy.org/
 
-**STDP**
-
-- implement Spike-timing dependent plasticity, and a learning task. -reinforcement-stdp?
-- update connection weights, based on firing patterns.
