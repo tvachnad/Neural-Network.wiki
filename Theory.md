@@ -23,13 +23,13 @@ connectedAxon.weight = rand * (1/connectedAxon.cpLength);
 **Signals:**
 - When a neuron receives a signal it's potential energy (this.acc) increases by an amount of the connection weight multiplied by the signal weight, which can be adjusted from the settings.
 
-**excitor build function:**
+**Excitatory neuron build function:**
 
 ``` 
 this.acc = this.acc + (this.prevReleaseAxon.weight * network_settings.signal_weight);
 ```
 
-**inhibitor build function:**
+**Inhibitory neuron build function:**
 
 ``` 
 this.acc = this.acc - (this.prevReleaseAxon.weight * network_settings.signal_weight);
