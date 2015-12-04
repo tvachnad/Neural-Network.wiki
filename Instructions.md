@@ -1,5 +1,7 @@
-Here we will provide detailed instructions for software
-- general use GUI
-- installing (requirements)
-- downloading
-- modification/development/contributions
+# How to Use the Interface:
+The interface is designed for ease of use by any person with basic computer knowledge. After accessing the network via the demo URL (or if you have downloaded the zip file from GitHub, by opening the index.HTML file) you can left click and drag anywhere on the network structure to alter the viewing angle. In addition, the simulation can be paused/unpaused by pressing the spacebar. However, this does not pause features which may be set to vary based on real-time (for example, “Replenish energy amount” changes every second whether or not the network is running).
+
+A collapsable control panel is set to be visible by default on the right hand side of the screen. The relevant statistics of the network are updated in real time under the “Info” tab at the top of the control panel. Additional tabs are divided into the following groups based on the network properties they affect: network settings, astrocyte settings, activation function settings, and visual settings. Parameters in these tabs can be modified and updated by the user in real time. However, it is important to note that some changes may not go into effect until the next time step of the simulation. Modifying these settings will result in different behavior of the network, which is always interesting to compare. 
+
+Note that activity dynamics of the network depend on levels of many parameters, so one might not see realistic activity moving throughout the network without tweaking these manually (in the menus at right).
+
