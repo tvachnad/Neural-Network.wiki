@@ -2,12 +2,14 @@ Welcome to the wiki for the **BrainPower Project**!
 
 Start here: 
 
-[Instructions](https://github.com/tvachnad/Neural-Network/wiki/Instructions)
+1. [Instructions](https://github.com/tvachnad/Neural-Network/wiki/Instructions)
 
-[Network details](https://github.com/tvachnad/Neural-Network/wiki/Network-details)
+For other details: 
 
-[Theory](https://github.com/tvachnad/Neural-Network/wiki/Theory)
+2. [Network details](https://github.com/tvachnad/Neural-Network/wiki/Network-details)
 
-[Project Plans](https://github.com/tvachnad/Neural-Network/wiki/Project-Plans)
+3. [Theory](https://github.com/tvachnad/Neural-Network/wiki/Theory)
+
+4. [Project Plans](https://github.com/tvachnad/Neural-Network/wiki/Project-Plans)
 
 
