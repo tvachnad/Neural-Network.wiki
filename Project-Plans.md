@@ -24,6 +24,30 @@ Key:   ☑ Task we did | ☐ To-do | ☒ Task we decided not to do
 1) Include the ability to set the "refractory period" duration in the "Activation function settings" The current one is a "hard refractory period".
 2) Also add a more realistic neuronal refractory period which works in parallel with the hard limit (current). For example, which degrease the membrane potential quite low after firing, which has a similar impact to hard refractory periods. This would come into play after the hard refractory period.
 
+
+
+### Realistic inhibitory/excitatory population statistics
+
+It seems the first four bullets below can be modeled in our network in a straightforward way
+1. Excitatory are roughly %80 of neurons, inhibitory %20.
+2. Excitatory neurons form a greater percentage long-range connections. Inhibitory neurons make more local connections. We could make the distributions biased in this way.
+3. Inhibitory are about 10-15x more connected than excitatory. We could do this as well.
+4. Inhibitory neurons, while fewer in number, displayed a much richer diversity of firing types and morphology. To model this, we could increase the range in connectivity types (e.g. 30-100 connections for inhibitory, or 6-15 for excitatory).
+5. Excitatory do not ever form connections to excitatory somata (cell bodies), but maybe axons? - this is a limited subset, so maybe we shouldn't bother to model it? Just to elaborate on the 5th bullet, there are roughly these 11 types of neuron to neuron connections which occur in biology:
+	a. axo-dendritic (ex->in, in->ex, in->in, ex->ex) * This the normal one we model
+	b. axo-somatic (ex->in, in->ex, in->in) - notice the missing combo here. * This is very similar to the normal one we model, though the axon has a greater and more linear impact on firing potential here than with the axo-dendritic.
+	c. axo-dendritic (ex->in, in->ex, in->in, ex->ex) * This one would require adding the axon's input after the threshold has kickstarted a firing event.
+	d. To give you a picture of what a,b,c look like, here is a diagram:  https://upload.wikimedia.org/wikipedia/commons/a/a9/Complete_neuron_cell_diagram_en.svg 
+
+Algorithmically, I think 1,2,3) can all collapse down to axo-dendritic.
+
+To conclude, in addition to adding our macro-connectivity (csv/text files), we can tune the network using the first four points above, but skip the 5th one.
+
+The blue brain paper http://www.cell.com/cell/abstract/S0092-8674%2815%2901191-5 :
+	"facilitation from inhibitory neurons is around two times stronger than from excitatory neurons".
+	observed in the model the emergent pattern that: the anti-correlated inhibitory activity canceled the highly correlated excitatory activity.
+
+
 Maybe someday
 -----
 ☐ Make display only a plugin for BRIAN: 
