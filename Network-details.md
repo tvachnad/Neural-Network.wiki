@@ -29,7 +29,7 @@ this.acc = this.acc - (this.prevReleaseAxon.weight * network_settings.signal_wei
 
 - Once the accumulated potential energy of the the neuron passes the minimum threshold, which can be adjusted from the settings, the neuron firing function is activated. The higher the membrane potential is, the higher the chance for the neuron to fire.
 
-**firing function:**
+**Firing function:**
 
 ``` 
 var rand = Math.random();
