@@ -7,3 +7,5 @@ Here we will give a basic description of the project and its goals. This page wi
 [Project Plans](https://github.com/tvachnad/Neural-Network/wiki/Project-Plans)
 
 [Theory](https://github.com/tvachnad/Neural-Network/wiki/Theory)
+
+[Network details](https://github.com/tvachnad/Neural-Network/wiki/Network-details)
