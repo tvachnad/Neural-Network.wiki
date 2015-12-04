@@ -41,7 +41,7 @@ Changing any of the following attributes will have no affect on network function
 - Axon Color
 - Background
 
-Technical details # 
+# Technical details
 
 **Neurons:**
 - Neurons can either be excitory or inhibitory.
