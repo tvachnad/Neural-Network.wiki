@@ -52,11 +52,11 @@ Algorithmically, I think 1,2,3) can all collapse down to axo-dendritic.
 
 To conclude, in addition to adding our macro-connectivity (csv/text files), we can tune the network using the first four points above, but skip the 5th one.
 
-The blue brain paper http://www.cell.com/cell/abstract/S0092-8674%2815%2901191-5 :
+The blue brain paper http://www.cell.com/cell/abstract/S0092-8674%2815%2901191-5 says
 
-	"facilitation from inhibitory neurons is around two times stronger than from excitatory neurons".
+"facilitation from inhibitory neurons is around two times stronger than from excitatory neurons".
 
-	observed in the model the emergent pattern that: the anti-correlated inhibitory activity canceled the highly correlated excitatory activity.
+observed in the model the emergent pattern that: the anti-correlated inhibitory activity canceled the highly correlated excitatory activity.
 
 
 Maybe someday
