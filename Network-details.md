@@ -1,5 +1,48 @@
 **An interactive 3D visualization of a neural network**
 
+##Modifications during simulation
+
+###Network Settings
+
+- Max Signals - the maximum number of signals allowed to exist at once.
+- Max Axon Distance - the farthest allowed connection a neuron can have.
+- Max Neuron Connections - the maximum number of connections a neuron can have.
+- Signal Min Speed/Max Speed - the speed of the signal.
+- reload - in order for "Max Axon Distance" and "Max Neuron Connections" to take effect the network has to be re-rendered. All the other attributes take effect in real time.
+
+###Energy pool Settings
+Energy regeneration function settings: All attributes take effect in real time
+- Replenish rate - the amount of energy regenerated per step. 
+- Regen. time (ms) - the fixed time-step to repeatedly regenerate that amount of energy.
+(the amount of energy replenished changes over time depending on the settings below, "replenish energy amount" is changed accordingly)
+- Minimum Threshold - the amount replenished never goes below this threshold.
+- Maximum Threshold - the amount replenished never goes above this threshold.
+- Freq. of rate change - frequency that the changes in replenish rate occur.
+- Amp. of rate change - the amount that "Replenish rate" will be changed by.
+
+###Activation Function Settings
+
+When neuron is ready to fire it fires with a probability equal to its energy level at that time.
+- Firing Threshold - when the energy level of the neuron reaches this threshold the neuron fires.
+- Signal Weight - the amount of energy that is added to a neuron when it recieves a signal.
+- Decay Time in ms - the amount of time it takes neurons to decay.
+
+
+###Visual Settings
+
+Changing any of the following attributes will have no affect on network functionality:
+- Signal Size
+- Neuron Size
+- Neuron Opacity
+- Axon Opacity Mult
+- Signal Color
+- Excitor Color
+- Inhibitor Color
+- Axon Color
+- Background
+
+Technical details # 
+
 **Neurons:**
 - Neurons can either be excitory or inhibitory.
 - Every 5th neuron that is initialized is inhibitory making it 20% of the whole network. Inhibitory neurons are shown as red dots while excitory neurons are shown as blue dots.
@@ -46,43 +89,3 @@ var rand = Math.random();
 			}
 ``` 
 
-##Modifications during simulation
-
-###Network Settings
-
-- Max Signals - the maximum number of signals allowed to exist at once.
-- Max Axon Distance - the farthest allowed connection a neuron can have.
-- Max Neuron Connections - the maximum number of connections a neuron can have.
-- Signal Min Speed/Max Speed - the speed of the signal.
-- reload - in order for "Max Axon Distance" and "Max Neuron Connections" to take effect the network has to be re-rendered. All the other attributes take effect in real time.
-
-###Energy pool Settings
-Energy regeneration function settings: All attributes take effect in real time
-- Replenish rate - the amount of energy regenerated per step. 
-- Regen. time (ms) - the fixed time-step to repeatedly regenerate that amount of energy.
-(the amount of energy replenished changes over time depending on the settings below, "replenish energy amount" is changed accordingly)
-- Minimum Threshold - the amount replenished never goes below this threshold.
-- Maximum Threshold - the amount replenished never goes above this threshold.
-- Freq. of rate change - frequency that the changes in replenish rate occur.
-- Amp. of rate change - the amount that "Replenish rate" will be changed by.
-
-###Activation Function Settings
-
-When neuron is ready to fire it fires with a probability equal to its energy level at that time.
-- Firing Threshold - when the energy level of the neuron reaches this threshold the neuron fires.
-- Signal Weight - the amount of energy that is added to a neuron when it recieves a signal.
-- Decay Time in ms - the amount of time it takes neurons to decay.
-
-
-###Visual Settings
-
-Changing any of the following attributes will have no affect on network functionality:
-- Signal Size
-- Neuron Size
-- Neuron Opacity
-- Axon Opacity Mult
-- Signal Color
-- Excitor Color
-- Inhibitor Color
-- Axon Color
-- Background
